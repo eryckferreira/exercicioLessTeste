@@ -1,0 +1,31 @@
+// ============================================
+// COMPONENTE - HEADER
+// ============================================
+
+header {
+    background-color: @color-primary;
+    position: sticky;
+    top: 0;
+    left: 0;
+
+    .container {
+        .flex-between();
+        padding: @sm 0;
+    }
+}
+
+.menu {
+    display: flex;
+
+    li {
+        font-weight: @font-weight-bold;
+        margin-left: @spacing-md;
+
+        a {
+            .link-reset(@color-white);
+        }
+    }
+}
+
+// Escaping: valor numérico de espaçamento usando variável de mapa
+@sm: @spacing-sm;

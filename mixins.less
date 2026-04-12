@@ -1,0 +1,27 @@
+// ============================================
+// MIXINS REUTILIZÁVEIS
+// ============================================
+
+// --- Flexbox layout ---
+.flex-between() {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+// --- Botão base ---
+.btn-base(@bg, @color, @radius) {
+    display: block;
+    background-color: @bg;
+    color: @color;
+    text-align: center;
+    padding: @spacing-xs 0;
+    border-radius: @radius;
+    text-decoration: none;
+}
+
+// --- Reset de link ---
+.link-reset(@color) {
+    color: @color;
+    text-decoration: none;
+}

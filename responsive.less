@@ -1,0 +1,28 @@
+// ============================================
+// RESPONSIVIDADE
+// Usa ESCAPING nas variáveis @bp-tablet e @bp-mobile
+// definidas em variables.less
+// ============================================
+
+// --- Tablet (max-width: 1023px) ---
+@media @bp-tablet {
+    .container {
+        max-width: @container-max-width-md;
+    }
+
+    .products {
+        grid-template-columns: @product-grid[cols-md];
+        column-gap: @product-grid[gap-col-md];
+    }
+}
+
+// --- Mobile (max-width: 767px) ---
+@media @bp-mobile {
+    .products {
+        display: block;
+    }
+
+    .product-item {
+        margin-bottom: @spacing-lg;
+    }
+}

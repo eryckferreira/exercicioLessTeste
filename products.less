@@ -1,0 +1,37 @@
+// ============================================
+// COMPONENTE - PRODUTOS
+// ============================================
+
+// Mapa de configuração do grid de produtos
+@product-grid: {
+    cols-lg:    @grid-cols-lg;
+    cols-md:    @grid-cols-md;
+    gap-col-lg: @grid-col-gap-lg;
+    gap-col-md: @grid-col-gap-md;
+    gap-row:    @grid-row-gap;
+}
+
+.products {
+    margin-top: @spacing-xl;
+    display: grid;
+    grid-template-columns: @product-grid[cols-lg];
+    column-gap: @product-grid[gap-col-lg];
+    row-gap: @product-grid[gap-row];
+    width: 100%;
+}
+
+.product-item {
+    img {
+        width: 100%;
+        border-radius: @border-radius-md;
+    }
+}
+
+.product-button {
+    .btn-base(@color-success, @color-white, @border-radius-sm);
+    margin-top: @spacing-xs;
+
+    &:hover {
+        background-color: @color-success-hover;
+    }
+}
